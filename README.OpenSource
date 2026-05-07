@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "fontconfig",
+        "License": "HPND-sell-variant;MIT-Modern-Variant;MIT",
+        "License File": "COPYING;COPYING;COPYING",
+        "Version Number": "23b3fc6e58a13d126b9c30fafc9a16f8bd7143e9",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/fontconfig.git@23b3fc6e58a13d126b9c30fafc9a16f8bd7143e9",
+        "Description": "第三方软件fontconfig，实现字体的fallback机制"
+    }
+]
